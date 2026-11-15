@@ -1,5 +1,7 @@
 # Shield Photo
 
+**Codex was used to generate the code**
+
 Shield Photo affiche les images de la carte SD directement sur 3DS, y compris Old 3DS et 2DS. Les photos d'origine restent inchangées. L'application lit les **JPEG et PNG** ; elle ne lit pas HEIC/HEIF ni les PNG entrelacés.
 
 ## Télécharger
