@@ -1,0 +1,35 @@
+BasicInfo:
+  Title: Shield Photo by Yanis v0.1.2
+  ProductCode: SHLDIMG01
+  Logo: Homebrew
+
+TitleInfo:
+  Category: Application
+  UniqueId: 0xA2102
+
+Option:
+  UseOnSD: true
+  FreeProductCode: true
+  EnableCrypt: false
+  EnableCompress: true
+
+AccessControlInfo:
+  CoreVersion: 2
+  DescVersion: 2
+  FileSystemAccess:
+    - DirectSdmc
+  ServiceAccessControl:
+    - APT:U
+    - cfg:s
+    - cfg:u
+    - fs:USER
+    - gsp::Gpu
+    - gsp::Lcd
+    - hid:USER
+    - nwm::EXT
+    - mcu::HWC
+
+SystemControlInfo:
+  SaveDataSize: 0KB
+  RemasterVersion: 1
+  StackSize: 0x40000
