@@ -1,10 +1,16 @@
 # Shield Photo
 
-**Codex was used to generate the code**
-
 Shield Photo affiche les images de la carte SD directement sur 3DS, y compris Old 3DS et 2DS. Les photos d'origine restent inchangées. L'application lit les **JPEG et PNG** ; elle ne lit pas HEIC/HEIF ni les PNG entrelacés.
 
-## Télécharger
+## Télécharger / Download
+
+**[ShieldPhoto-v0.1.2.cia (v1)](https://github.com/Shield-77/Shield-Lecteur-d-images-2d-3d/releases/download/v1/ShieldPhoto-v0.1.2.cia)** · [Toutes les releases](https://github.com/Shield-77/Shield-Lecteur-d-images-2d-3d/releases)
+
+Sur une 3DS modifiée, ouvrir FBI > Remote Install > Scan QR Code.
+
+<img src="docs/cia-qr.svg" width="220" alt="QR code FBI vers le CIA v1" />
+
+## Version actuelle
 
 La dernière release est **[v1](https://github.com/Shield-77/Shield-Lecteur-d-images-2d-3d/releases/tag/v1)**, avec le fichier `ShieldPhoto-v0.1.2.cia`. La version affichée dans l'application est v0.1.2 ; le Title ID est `000400000A210200` et la version interne du CIA est 18.
 
@@ -22,3 +28,7 @@ Sur certains modèles 3D, le curseur de profondeur place la photo sur un plan st
 Le code de la release est dans [`source/`](source/) ; `Makefile`, `include/`, `assets/` et les scripts nécessaires sont également présents. Le fanart local `callie.jpg` n'est pas distribué dans ce dépôt et n'est pas nécessaire à la compilation. Aucun outil `makerom` exécutable n'est redistribué.
 
 Installer devkitPro/devkitARM, libctru, libjpeg, libpng, `makerom` compatible et `bannertool`, puis lancer `make cia` ; fournir `MAKEROM=/chemin/vers/makerom` si nécessaire. Le code propre au projet est sous [GPLv3](LICENSE). Les visuels SHIELD et le nom du projet restent l'identité de Shield-77 ; une modification doit être présentée comme telle. Le code a été généré avec l'aide de Codex et testé sur matériel par Shield-77 selon ses releases.
+
+## Développement
+
+Le code a été généré avec l'aide d'OpenAI Codex, un assistant de programmation par IA. SHIELD-77 conçoit les fonctionnalités et teste les applications sur console.
