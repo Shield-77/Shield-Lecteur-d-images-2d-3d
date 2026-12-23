@@ -1,3 +1,20 @@
+
+> [!NOTE]
+> ### SHIELD: The Undefined End
+>
+> Active development is on hold until summer 2027
+> (July/August) at the earliest, for personal and
+> financial reasons.
+>
+> All SHIELD projects remain free and open source.
+> Community contributions are still welcome.
+>
+> No confirmed return date.
+>
+> — Shield-77
+
+
+
 # Shield Photo
 
 Shield Photo affiche les images de la carte SD directement sur 3DS, y compris Old 3DS et 2DS. Les photos d'origine restent inchangées. L'application lit les **JPEG et PNG** ; elle ne lit pas HEIC/HEIF ni les PNG entrelacés.
